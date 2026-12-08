@@ -24,7 +24,7 @@ DermTrace is a shared home for processed skin and fibrosis transcriptomic data: 
 | Path | Contents |
 |---|---|
 | [`data/processed/`](data/processed/) | Every processed dataset — see [Data](#data) |
-| [`data/raw/`](data/raw/) | Cohort registries and download manifests. Raw downloads are not committed. |
+| [`data/raw/`](data/raw/) | Cohort registries and download manifests. Raw downloads are not committed — its [README](data/raw/README.md) says where each one is. |
 | [`data/schemas/`](data/schemas/) | Feature and target schemas |
 | [`scripts/tsaolab_rnaseq/`](scripts/tsaolab_rnaseq/) | Pipeline that builds the Tsao lab RNA-seq dataset from FASTQs |
 | [`keloidbench/`](keloidbench/) | KeloidBench as published: poster, paper, code, results, demo and website source |
@@ -53,7 +53,7 @@ Two different things are going on:
 - The **public-cohort** matrices (`public_keloid_*_expression_wide.parquet`, `*_X.npy`, `*_encoder_decoder_samples.jsonl`) were **never committed** and are gitignored.
 - The **bulk, microarray, single-cell and spheroid** matrices and tables *were* committed until 2026-07-09, when commit `e625f2f` stopped tracking them. Those versions are preserved under [`data/processed/archive/2026-07-09/`](data/processed/archive/2026-07-09/) — including the keloid signature tables and all thirteen spheroid tables.
 
-Anything not committed is rebuilt by the script in the **Built by** column below.
+Anything not committed is rebuilt by the script in the **Built by** column below. The raw inputs those scripts read are not committed either, so folders such as `data/raw/bulk_rnaseq/` look empty on GitHub; [`data/raw/README.md`](data/raw/README.md) lists where to get each one.
 
 ### Dataset catalog
 

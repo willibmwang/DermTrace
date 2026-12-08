@@ -4,6 +4,7 @@
 /data/raw/bulk_rnaseq/*
 /data/raw/scrna_spatial/*
 !/data/raw/bulk_rnaseq/.gitkeep
+!/data/raw/bulk_rnaseq/README.md
 !/data/raw/scrna_spatial/.gitkeep
 
 # Model checkpoints and weights
